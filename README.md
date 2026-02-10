@@ -1,6 +1,6 @@
 # 📊 Power BI Portfolio
 
-A collection of Power BI dashboards and reports created during the **Data Science with Ajay Yadav** course and **Alex The Analyst** YouTube tutorials — covering data modeling, DAX formulas, Power Query transformations, and interactive dashboard design.
+A collection of Power BI dashboards and reports created during a **Data Science training program** and YouTube tutorials — covering data modeling, DAX formulas, Power Query transformations, and interactive dashboard design.
 
 ---
 
@@ -8,8 +8,8 @@ A collection of Power BI dashboards and reports created during the **Data Scienc
 
 ```
 powerbi-portfolio/
-├── alex-the-analyst/       # Power BI projects from YouTube tutorials
-├── vivek-class/            # Power BI coursework (Vivek instructor)
+├── youtube-tutorials/       # Power BI projects from YouTube tutorials
+├── coursework/              # Power BI class projects
 ├── datasets/               # Source data files (CSV, XLSX, JSON)
 ├── .gitignore
 └── README.md
@@ -17,7 +17,7 @@ powerbi-portfolio/
 
 ---
 
-## 📋 Alex The Analyst — YouTube Projects
+## 📋 YouTube Tutorial Projects
 
 | # | Dashboard | Description |
 |---|-----------|-------------|
@@ -28,7 +28,7 @@ powerbi-portfolio/
 
 ---
 
-## 📋 Vivek Class — Coursework
+## 📋 Coursework
 
 | # | Dashboard | Description |
 |---|-----------|-------------|
