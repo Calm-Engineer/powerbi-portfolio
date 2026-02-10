@@ -1,0 +1,15 @@
+# Power BI
+*.pbix.bak
+*.tmp
+*.pbit
+
+# Datasets (keep tracked)
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+*.code-workspace

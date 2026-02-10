@@ -1,0 +1,9 @@
+Data Source
+
+Data:
+
+https://api.worldbank.org/v2/country/all?format=JSON&per_page=500
+
+Metadata:
+
+Population: https://api.worldbank.org/v2/sources/2/series/SP.POP.TOTL/metadata?format=JSON
