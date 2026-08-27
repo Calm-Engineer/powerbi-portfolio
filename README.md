@@ -47,6 +47,7 @@ powerbi-portfolio/
 |------|-------------|
 | 01st Nov Data Co.xlsx | Primary business dataset |
 | Apocolypse Food Prep.xlsx | Power Query tutorial data |
+| Apocolypse Food Prep - Power Query Editor Tutorial (1).xlsx | Power Query tutorial data (companion file) |
 | us-states.csv | US geographic data |
 | us-states-population-by-year.csv | Population trends |
 | countries-indicators.csv | Global indicators |
@@ -69,7 +70,20 @@ powerbi-portfolio/
 
 1. Download [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free)
 2. Open any `.pbix` file
-3. Datasets are embedded in `.pbix` files — no external data needed
+3. `datasets/` contains source files used by these reports. Opening a `.pbix`
+   file shows the data that was cached when it was last saved, but at least
+   one report (`class_6`/`class_9`) documents a live external dependency —
+   see `datasets/DataSource_PowerBI_class6.txt`, which points at the World
+   Bank API — so external data may be needed if you try to **Refresh** rather
+   than just view.
+
+> **Note on verification:** these `.pbix` files could not be verified by
+> actually opening or refreshing them — Power BI Desktop isn't installed in
+> this environment, and unlike this repo's siblings (`.sql`, `.xlsx`), a
+> `.pbix`'s binary `DataModel` and (in these files) missing `DataMashup`
+> container don't expose data-source or refresh info to static inspection.
+> If you're relying on these files' data connections working, opening and
+> refreshing them in Power BI Desktop yourself is recommended.
 
 ---
 
